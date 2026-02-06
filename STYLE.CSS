@@ -1,0 +1,214 @@
+/* ================= FONT ================= */
+@font-face {
+    font-family: "NimbusSans";
+    src: url("./NimbusSansL-BoldItalic.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "NimbusSans", sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+/* ================= NAVBAR ================= */
+#nav {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 3vw;
+}
+
+#nav a {
+    color: black;
+    text-decoration: none;
+}
+
+#nleft {
+    margin-left: 7vw;
+    display: flex;
+    gap: 20px;
+    font-size: 2vw;
+}
+
+#nright {
+    font-size: 2vw;
+}
+
+#center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 10px;
+}
+
+/* ================= HERO SECTION ================= */
+#hero {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 15vw;
+    padding: 0 10vw;
+}
+
+/* ---------- Sustain Block ---------- */
+#sustain {
+    width: 10vw;
+}
+
+#sustain p {
+    font-size: 14px;
+    opacity: 0.7;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+#sustain-image {
+    position: relative;
+    width: 100%;
+    height: 15vw;
+}
+
+#sustain-image img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ---------- Empherial Block ---------- */
+#empherial {
+    position: relative;
+    width: 30vw;
+    min-height: 42vw;
+    height: fit-content;
+}
+
+#empherial img {
+    width: 100%;
+    height: 100%;
+    min-height: 42vw;
+    object-fit: cover;
+}
+
+#empherial #headings {
+    position: absolute;
+    top: -20%;
+    left: -20%;
+}
+
+#empherial h1 {
+    font-size: 6vw;
+    font-weight: 100;
+    word-spacing: -0.4vw;
+    line-height: 1;
+}
+
+#empherial p {
+    width: 50%;
+    font-size: 1vw;
+    line-height: 1;
+}
+
+/* ---------- Visit Gallery ---------- */
+#vsistcontain {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#circle {
+    width: 3vw;
+    height: 3vw;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* ================= MOTIVE SECTION ================= */
+#motive {
+     display: block; 
+    justify-content: space-between;
+    margin-top: 15vw;
+    padding: 3vw 10vw;
+    margin-left: 5vw;
+}
+
+#motive p {
+    width: 80%;
+    font-size: 10px;
+    flex-wrap: wrap;
+}
+
+/* Highlight Boxes */
+#motive #im1,
+#motive #im2 {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin: 0 10px;
+    background-color: red;
+    border-radius: 10px;
+}
+
+/* ================= PICTURE SECTION ================= */
+#picture {
+    width: 100%;
+    height: 45vw;
+    
+    padding: 0vw 13vw;
+    display: flex;
+    justify-content: space-between;
+}
+#picture #pic1{
+    height: 18vw;
+    width: 13vw;
+
+}
+#pic1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#picture #picture1{
+    height: 100%;
+    width: 100%;
+    background-color: red;
+
+}
+
+#picture #picture2{
+    height: 100%;
+    width: 100%;
+    background-color: red;
+
+}
+
+
+#picture #pic2{
+    height: 22vw;
+    width: 18vw;
+    
+
+}
+#pic2 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
